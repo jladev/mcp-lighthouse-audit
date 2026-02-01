@@ -1,0 +1,39 @@
+{
+  "name": "mcp-lighthouse-audit",
+  "version": "1.0.0",
+  "description": "MCP server for detailed Lighthouse audits",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-lighthouse-audit": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "lighthouse",
+    "audit",
+    "performance",
+    "accessibility",
+    "seo"
+  ],
+  "author": "jladev",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@modelcontextprotocol/sdk": "^1.4.0",
+    "chrome-launcher": "^1.2.1",
+    "lighthouse": "^12.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.12.0",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
